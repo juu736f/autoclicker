@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="autoclicker.vcxproj" Id="811794fe-1011-4dcd-ae8c-bcfc24972322" />
+</Solution>
